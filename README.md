@@ -6,20 +6,18 @@
 
 <p align="center">
   <a href="https://linkedin.com/in/annswaahid"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-  <a href="https://annswaahid.dev"><img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white" /></a>
-  <a href="https://leetcode.com/annswaahid"><img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" /></a>
-  <a href="https://upwork.com/freelancers/annswaahid"><img src="https://img.shields.io/badge/Upwork-6FDA44?style=for-the-badge&logo=upwork&logoColor=white" /></a>
+  <a href=""><img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white" /></a>
+  <a href=""><img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" /></a>
+  <a href=""><img src="https://img.shields.io/badge/Upwork-6FDA44?style=for-the-badge&logo=upwork&logoColor=white" /></a>
   <a href="mailto:annswaahid@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
 </p>
 
 ---
 
-### 🚀 About Me
+###  About Me
 
-- 🔭 I build **scalable web applications, REST APIs, and developer tools** with clean UI and efficient backend systems
-- 🌱 Currently exploring **iOS development with Swift** and cloud infrastructure
-- 📍 Based in **Pakistan**
-- 💼 **Open to Internships (SWE / iOS)**
+- 🔭 As a FullStack developer specializing in the MERN stack, I understand the pain points that many clients face when it comes to software development. You need high-quality work that delivers real outcomes, but it can be challenging to find a developer who has the skills and experience necessary to deliver on that promise. That's where I come in.
+- 💼 So if you're looking for a FullStack developer who can help you achieve your goals and solve the pain points of software development, look no further. Let's work together to build a long-term relationship and create exceptional outcomes for your business.
 - ⚡ Fun fact: I love turning ideas into production-ready products
 
 ---
@@ -61,15 +59,7 @@
 <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=github-actions&logoColor=white"/>
 
 </td>
-<td valign="top" width="25%">
 
-**Mobile**
-<br/>
-<img src="https://img.shields.io/badge/Swift-FA7343?style=flat-square&logo=swift&logoColor=white"/><br/>
-<img src="https://img.shields.io/badge/iOS-000000?style=flat-square&logo=ios&logoColor=white"/><br/>
-<img src="https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white"/>
-
-</td>
 </tr>
 </table>
 
@@ -81,14 +71,14 @@
 <tr>
 <td width="50%">
 
-**[🔍 network-detector](https://github.com/annswaahid/network-detector)**
+**[Project-1](https://github.com/annswaahid/network-detector)**
 <br/>Real-time network monitoring & threat detection system with a React dashboard.
 <br/>`TypeScript`
 
 </td>
 <td width="50%">
 
-**[📰 ai-news-finder](https://github.com/annswaahid/ai-news-finder)**
+**[Project-2](https://github.com/annswaahid/ai-news-finder)**
 <br/>AI-powered news aggregator with modern UI and real-time updates.
 <br/>`JavaScript`
 
@@ -97,14 +87,14 @@
 <tr>
 <td width="50%">
 
-**[💼 portfolio](https://github.com/annswaahid/portfolio)**
+**[Project-3](https://github.com/annswaahid/portfolio)**
 <br/>Personal portfolio website built with Next.js and Tailwind CSS.
 <br/>`TypeScript`
 
 </td>
 <td width="50%">
 
-**[🤖 rag-assistant](https://github.com/annswaahid/rag-assistant)**
+**[Project-4t](https://github.com/annswaahid/rag-assistant)**
 <br/>RAG-based AI assistant using LLMs, embeddings, and a vector database.
 <br/>`Python`
 
@@ -113,16 +103,14 @@
 <tr>
 <td width="50%">
 
-**[🛒 pos-saas](https://github.com/annswaahid/pos-saas)**
+**[Project-5s](https://github.com/annswaahid/pos-saas)**
 <br/>POS & inventory management SaaS application for small businesses.
 <br/>`TypeScript`
 
 </td>
 <td width="50%">
 
-**[📱 ios-learning](https://github.com/annswaahid/ios-learning)**
-<br/>My journey in iOS development with Swift and SwiftUI.
-<br/>`Swift`
+
 
 </td>
 </tr>
