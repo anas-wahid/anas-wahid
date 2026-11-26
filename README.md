@@ -65,60 +65,32 @@
 
 ---
 
-### 📌 Pinned Projects
+### Projects
 
-<table>
-<tr>
-<td width="50%">
+#### AI & Developer Tools
 
-**[Project-1](https://github.com/annswaahid/network-detector)**
-<br/>Real-time network monitoring & threat detection system with a React dashboard.
-<br/>`TypeScript`
+| Project | Description |
+| --- | --- |
+| [AI Repository Analyzer](https://github.com/anas-wahid/AI-Repo-Analysis-) | Repository analysis and AI-assisted test generation with Next.js. |
+| [Pakistan News Agent](https://github.com/anas-wahid/AI-News-Finder) | Pakistan-focused news aggregation with summaries and a React interface. |
+| [Adaptive RAG Agent](https://github.com/anas-wahid/RAG) | Document Q&A with FastAPI, LangGraph, ChromaDB, and React. |
+| [Network Detector](https://github.com/anas-wahid/Network-detector) | Dashboard for network activity, system processes, and security monitoring. |
 
-</td>
-<td width="50%">
+#### Websites & Interfaces
 
-**[Project-2](https://github.com/annswaahid/ai-news-finder)**
-<br/>AI-powered news aggregator with modern UI and real-time updates.
-<br/>`JavaScript`
+| Project | Description |
+| --- | --- |
+| [Developer Portfolio](https://github.com/anas-wahid/Portfolio) | Personal portfolio with project showcases and an interactive interface. |
+| [Wardrobe Storefront](https://github.com/anas-wahid/Client01) | UK wardrobe storefront built with React and TanStack Router. |
+| [Drag-and-Drop Task Board](https://github.com/anas-wahid/Drag-and-Drop-) | Task board built with HTML, CSS, and JavaScript. |
 
-</td>
-</tr>
-<tr>
-<td width="50%">
+#### Learning & Reference
 
-**[Project-3](https://github.com/annswaahid/portfolio)**
-<br/>Personal portfolio website built with Next.js and Tailwind CSS.
-<br/>`TypeScript`
-
-</td>
-<td width="50%">
-
-**[Project-4t](https://github.com/annswaahid/rag-assistant)**
-<br/>RAG-based AI assistant using LLMs, embeddings, and a vector database.
-<br/>`Python`
-
-</td>
-</tr>
-<tr>
-<td width="50%">
-
-**[Project-5s](https://github.com/annswaahid/pos-saas)**
-<br/>POS & inventory management SaaS application for small businesses.
-<br/>`TypeScript`
-
-</td>
-<td width="50%">
-
-
-
-</td>
-</tr>
-</table>
+| Project | Description |
+| --- | --- |
+| [VPS Deployment Guide](https://github.com/anas-wahid/deployment) | Reference guide for deploying a web application to a VPS. |
 
 ---
-
-
 
 ### 🌐 Connect With Me
 
