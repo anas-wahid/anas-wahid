@@ -6,9 +6,6 @@
 
 <p align="center">
   <a href="https://linkedin.com/in/annswaahid"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-  <a href=""><img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white" /></a>
-  <a href=""><img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" /></a>
-  <a href=""><img src="https://img.shields.io/badge/Upwork-6FDA44?style=for-the-badge&logo=upwork&logoColor=white" /></a>
   <a href="mailto:annswaahid@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
 </p>
 
@@ -19,6 +16,31 @@
 - 🔭 As a FullStack developer specializing in the MERN stack, I understand the pain points that many clients face when it comes to software development. You need high-quality work that delivers real outcomes, but it can be challenging to find a developer who has the skills and experience necessary to deliver on that promise. That's where I come in.
 - 💼 So if you're looking for a FullStack developer who can help you achieve your goals and solve the pain points of software development, look no further. Let's work together to build a long-term relationship and create exceptional outcomes for your business.
 - ⚡ Fun fact: I love turning ideas into production-ready products
+
+---
+
+### Featured Projects
+
+| Project | What it does |
+| --- | --- |
+| [Adaptive RAG Agent](https://github.com/anas-wahid/RAG) | Answers questions over documents and web pages using FastAPI, LangGraph, ChromaDB, and React. |
+| [Network Detector](https://github.com/anas-wahid/Network-detector) | Shows network connections, running processes, and file changes in a live security dashboard. |
+| [Pakistan News Agent](https://github.com/anas-wahid/AI-News-Finder) | Collects and summarizes Pakistani news by category, with a React interface and export options. |
+
+### More Projects
+
+| Project | What it does |
+| --- | --- |
+| [TESTO — AI Repository Analyzer](https://github.com/anas-wahid/AI-Repo-Analysis-) | Next.js project for repository analysis and AI-assisted test generation. |
+| [Wardrobe Storefront](https://github.com/anas-wahid/Client01) | UK furniture storefront prototype with product listings, built with React and TanStack Router. |
+| [Developer Portfolio](https://github.com/anas-wahid/Portfolio) | Source repository for my personal portfolio. |
+| [Drag-and-Drop Task Board](https://github.com/anas-wahid/Drag-and-Drop-) | A three-column board with draggable cards, built with HTML, CSS, and JavaScript. |
+
+### Learning & Reference
+
+- [VPS Deployment Guide](https://github.com/anas-wahid/deployment) — Steps for deploying a web application to a VPS.
+- [Practice](https://github.com/anas-wahid/Practice) — Coding exercises and experiments.
+- [Global Notes](https://github.com/anas-wahid/Global-Notes) — Early project repository.
 
 ---
 
@@ -62,33 +84,6 @@
 
 </tr>
 </table>
-
----
-
-### Projects
-
-#### AI & Developer Tools
-
-| Project | Description |
-| --- | --- |
-| [AI Repository Analyzer](https://github.com/anas-wahid/AI-Repo-Analysis-) | Repository analysis and AI-assisted test generation with Next.js. |
-| [Pakistan News Agent](https://github.com/anas-wahid/AI-News-Finder) | Pakistan-focused news aggregation with summaries and a React interface. |
-| [Adaptive RAG Agent](https://github.com/anas-wahid/RAG) | Document Q&A with FastAPI, LangGraph, ChromaDB, and React. |
-| [Network Detector](https://github.com/anas-wahid/Network-detector) | Dashboard for network activity, system processes, and security monitoring. |
-
-#### Websites & Interfaces
-
-| Project | Description |
-| --- | --- |
-| [Developer Portfolio](https://github.com/anas-wahid/Portfolio) | Personal portfolio with project showcases and an interactive interface. |
-| [Wardrobe Storefront](https://github.com/anas-wahid/Client01) | UK wardrobe storefront built with React and TanStack Router. |
-| [Drag-and-Drop Task Board](https://github.com/anas-wahid/Drag-and-Drop-) | Task board built with HTML, CSS, and JavaScript. |
-
-#### Learning & Reference
-
-| Project | Description |
-| --- | --- |
-| [VPS Deployment Guide](https://github.com/anas-wahid/deployment) | Reference guide for deploying a web application to a VPS. |
 
 ---
 
